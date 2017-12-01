@@ -21,7 +21,7 @@
 [![Screen-Shot-2560-12-01-at-01.43.02.png](https://www.picz.in.th/images/2017/12/01/Screen-Shot-2560-12-01-at-01.43.02.png)](https://www.picz.in.th/image/dj7pjz)
 [![Screen-Shot-2560-12-01-at-01.45.58.png](https://www.picz.in.th/images/2017/12/01/Screen-Shot-2560-12-01-at-01.45.58.png)](https://www.picz.in.th/image/dj7vp8)
 [![Screen-Shot-2560-12-01-at-01.46.11.png](https://www.picz.in.th/images/2017/12/01/Screen-Shot-2560-12-01-at-01.46.11.png)](https://www.picz.in.th/image/dj7JNR)
-[![Screen-Shot-2560-12-01-at-01.46.28.png](https://www.picz.in.th/images/2017/12/01/Screen-Shot-2560-12-01-at-01.46.28.png)](https://www.picz.in.th/image/dj7LU0)
+![Capturebecd2957693fbef0.jpg](https://www.picz.in.th/images/2017/12/01/Capturebecd2957693fbef0.jpg)0
 [![Screen-Shot-2560-12-01-at-01.46.45.png](https://www.picz.in.th/images/2017/12/01/Screen-Shot-2560-12-01-at-01.46.45.png)](https://www.picz.in.th/image/dj7eru)
 ## API ที่ใช้งาน
 * Facebook
