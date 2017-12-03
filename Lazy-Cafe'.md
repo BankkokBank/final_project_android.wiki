@@ -29,5 +29,5 @@
 * Firebase
      url : https://console.firebase.google.com/project/lazy-cafe/database/lazy-cafe/data
 ## Link Apk
-  https://goo.gl/zYTYVa
+  https://goo.gl/7vLWVz
 ## Link VDO Presentation
