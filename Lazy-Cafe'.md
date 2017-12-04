@@ -30,5 +30,7 @@
      url : https://console.firebase.google.com/project/lazy-cafe/database/lazy-cafe/data
 ## Link Apk
   https://goo.gl/7vLWVz
+## Link Google Play
+  https://play.google.com/store/apps/details?id=kmitl.bank58070041.finalproject.lazycafe&hl=th
 ## Link VDO Presentation
   https://youtu.be/aB3EwH6yF0U
